@@ -1,0 +1,6 @@
+{
+  "name": "NiVi",
+  "description": "NiVi – Nurture Inner Vision. A peaceful mindfulness sanctuary for daily intentions, gratitude, affirmations, manifestation, aligned goals, and reflective journaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

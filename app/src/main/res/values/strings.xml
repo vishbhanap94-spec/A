@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NiVi</string>
+    <string name="app_full_name">NiVi – Nurture Inner Vision</string>
+    <string name="app_tagline">Think it. Feel it. Live it.</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_journal">Journal</string>
+    <string name="nav_my_space">My Space</string>
+
+    <!-- Home -->
+    <string name="home_daily_intention">Daily Intention</string>
+    <string name="home_todays_affirmation">Today\'s Affirmation</string>
+    <string name="home_daily_progress">Daily Progress</string>
+    <string name="home_edit_intention">Set Intention</string>
+    <string name="home_quick_rituals">Gentle Rituals</string>
+
+    <!-- Practice -->
+    <string name="practice_title">Practice</string>
+    <string name="practice_subtitle">Cultivate stillness, wonder &amp; alignment</string>
+    <string name="practice_tab_gratitude">Gratitude</string>
+    <string name="practice_tab_affirmations">Affirmations</string>
+    <string name="practice_tab_manifest">Manifest</string>
+    <string name="practice_breathing_title">Guided Breathing</string>
+
+    <!-- Goals -->
+    <string name="goals_title">Goals</string>
+    <string name="goals_subtitle">Aligned across your four inner pillars</string>
+    <string name="pillar_feelings">Feelings</string>
+    <string name="pillar_thoughts">Thoughts</string>
+    <string name="pillar_behavior">Behavior</string>
+    <string name="pillar_emotions">Emotions</string>
+
+    <!-- Journal -->
+    <string name="journal_title">Journal</string>
+    <string name="journal_subtitle">Notice what rises, honor what stays</string>
+    <string name="journal_mood_rhythm">Mood Rhythm</string>
+    <string name="journal_new_reflection">New Reflection</string>
+
+    <!-- My Space -->
+    <string name="my_space_title">My Space</string>
+    <string name="my_space_subtitle">Your personal sanctuary &amp; gentle rhythms</string>
+    <string name="my_space_reminders">Daily Reminders</string>
+    <string name="my_space_privacy_note">All reflections, goals, and intentions are stored privately on your device.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">NiVi Gentle Reminders</string>
+    <string name="notification_channel_desc">Peaceful daily nudges for intentions, affirmations, gratitude, and reflection</string>
+</resources>
